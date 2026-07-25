@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.36
+- Bump version to 1.0.36.
+
+
 ## 1.0.35
 - Bump version to 1.0.35.
 
