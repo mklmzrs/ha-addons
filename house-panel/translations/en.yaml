@@ -1,0 +1,10 @@
+configuration:
+  mode:
+    name: Mode
+    description: "pretend: made-up devices. view_only: shows the real house, buttons do nothing. live: buttons control the house."
+  kindle_ip:
+    name: Kindle address
+    description: The only device allowed to open the panel. Reserve this address for the Kindle in your router.
+  owner_code:
+    name: Owner code
+    description: 4 to 8 digits. Closes the full-screen panel on the Kindle. Anyone who manages Home Assistant can read it here.
