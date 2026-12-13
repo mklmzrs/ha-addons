@@ -1,0 +1,7 @@
+configuration:
+  tv_ip:
+    name: TV address
+    description: The only device allowed to open the live picture. Reserve this address for the TV in your router.
+  cameras:
+    name: Cameras
+    description: "Up to 4. Leave empty for the built-in list. For each, a name to show on the picture and the camera's entity ID."
