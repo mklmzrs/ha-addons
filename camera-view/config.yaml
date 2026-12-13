@@ -1,6 +1,6 @@
 # Edited in the bnb repository (apps/camera-view/listing). The release fills in the version.
 name: Camera View
-version: "1.0.1"
+version: "1.0.2"
 slug: camera_view
 description: Shows the house cameras together on the TV
 url: https://github.com/mklmzrs/ha-addons
@@ -9,7 +9,6 @@ arch:
   - aarch64
   - amd64
 init: false
-homeassistant_api: true
 ports:
   8300/tcp: 8300
 ports_description:
@@ -19,6 +18,9 @@ options:
   cameras: []
 schema:
   tv_ip: match(^[0-9]{1,3}([.][0-9]{1,3}){3}$)
+  recorder_ip: match(^[0-9]{1,3}([.][0-9]{1,3}){3}$)
+  recorder_user: str
+  recorder_password: password
   cameras:
     - name: str
-      entity: match(^camera[.][a-z0-9_]+$)
+      channel: int(1,16)

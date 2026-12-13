@@ -2,6 +2,15 @@ configuration:
   tv_ip:
     name: TV address
     description: The only device allowed to open the live picture. Reserve this address for the TV in your router.
+  recorder_ip:
+    name: Recorder address
+    description: The Reolink recorder the cameras are connected to. RTSP must be on in its network settings.
+  recorder_user:
+    name: Recorder user
+    description: Use a viewing-only user rather than the administrator if the recorder lets you create one.
+  recorder_password:
+    name: Recorder password
+    description: Stays in Home Assistant. Anyone who manages Home Assistant can read it here.
   cameras:
     name: Cameras
-    description: "Up to 4. Leave empty for the built-in list. For each, a name to show on the picture and the camera's entity ID."
+    description: "Up to 4. Leave empty for the built-in list. For each, a name to show on the picture and the camera's channel number on the recorder."
