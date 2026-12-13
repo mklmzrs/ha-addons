@@ -1,6 +1,6 @@
 # Edited in the bnb repository (apps/camera-view/listing). The release fills in the version.
 name: Camera View
-version: "1.0.3"
+version: "1.0.4"
 slug: camera_view
 description: Shows the house cameras together on the TV
 url: https://github.com/mklmzrs/ha-addons
