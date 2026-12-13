@@ -8,6 +8,9 @@ configuration:
   owner_code:
     name: Owner code
     description: 4 to 8 digits. Closes the full-screen panel on the Kindle. Anyone who manages Home Assistant can read it here.
+  cctv_button:
+    name: CCTV button
+    description: Shows the CCTV button on the Kindle's Videos tab, which puts the house cameras on the living room TV. Turn it off to hide it. Takes effect when the app restarts.
   videos:
     name: Videos
     description: "Up to 20. Leave empty for the built-in list. For each, a title for the button and a YouTube link or video ID. Played on the TV by script.house_play_video."

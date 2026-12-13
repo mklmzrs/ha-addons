@@ -2,6 +2,7 @@
 
 Newest first.
 
+- The CCTV button shows only while CCTV button is on in this app's Configuration tab.
 - The Lights tab is simpler: Outside, with its on and off buttons, then Corridor. Change opens the colors and the schedule.
 - More videos, including Pinecraft, eating downtown and UTC. The list scrolls.
 - New icon.
