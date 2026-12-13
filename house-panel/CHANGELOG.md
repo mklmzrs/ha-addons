@@ -2,6 +2,8 @@
 
 Newest first.
 
+- The Lights tab is simpler: Outside, with its on and off buttons, then Corridor. Change opens the colors and the schedule.
+- More videos, including Pinecraft, eating downtown and UTC. The list scrolls.
 - New icon.
 - Exterior color no longer offers Sunset: that light effect switches the lights off after about 10 minutes.
 - The buttons for going out and coming back are larger.
