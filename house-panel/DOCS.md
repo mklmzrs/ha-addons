@@ -12,3 +12,6 @@ Guest controls for the house, shown full screen on a Kindle.
 | live | Buttons control the house |
 
 Only the Kindle's address can open the panel. The owner code closes the full-screen view.
+
+**Videos** lists the buttons on the Videos tab: a title and a YouTube link or video ID, up to 6. Restart the app after changing them. They are
+played by `script.house_play_video` in Home Assistant, which gets the ID as `video`.

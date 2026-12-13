@@ -8,3 +8,6 @@ configuration:
   owner_code:
     name: Owner code
     description: 4 to 8 digits. Closes the full-screen panel on the Kindle. Anyone who manages Home Assistant can read it here.
+  videos:
+    name: Videos
+    description: "Up to 6. For each, a title for the button and a YouTube link or video ID. Played on the TV by script.house_play_video."
