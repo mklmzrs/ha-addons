@@ -2,6 +2,9 @@
 
 Newest first.
 
+- Home shows the weather: now, today and the next two days.
+- On check-out day, Home shows the check-out time and a button for leaving. Set the time in Configuration.
+- Every screen shows a warning while water is detected or the patio door has been open for 5 minutes.
 - The CCTV button shows only while CCTV button is on in this app's Configuration tab.
 - The Lights tab is simpler: Outside, with its on and off buttons, then Corridor. Change opens the colors and the schedule.
 - More videos, including Pinecraft, eating downtown and UTC. The list scrolls.

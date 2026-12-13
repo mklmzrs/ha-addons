@@ -11,6 +11,9 @@ configuration:
   cctv_button:
     name: CCTV button
     description: Shows the CCTV button on the Kindle's Videos tab, which puts the house cameras on the living room TV. Turn it off to hide it. Takes effect when the app restarts.
+  checkout_time:
+    name: Check-out time
+    description: Shown on the Kindle on check-out day, as 24-hour time. 10:00 is 10 AM. Takes effect when the app restarts.
   videos:
     name: Videos
     description: "Up to 20. Leave empty for the built-in list. For each, a title for the button and a YouTube link or video ID. Played on the TV by script.house_play_video."
