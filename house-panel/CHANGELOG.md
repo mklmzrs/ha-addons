@@ -2,6 +2,7 @@
 
 Newest first.
 
+- After the Kindle wakes up, the panel keeps the last screen while Wi-Fi reconnects, instead of showing "Can't reach the house" for a few seconds.
 - Home shows the weather: now, today and the next two days.
 - On check-out day, Home shows the check-out time and a button for leaving. Set the time in Configuration.
 - Every screen shows a warning while water is detected or the patio door has been open for 5 minutes.
