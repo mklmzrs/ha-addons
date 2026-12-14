@@ -1,6 +1,6 @@
 # Edited in the bnb repository (apps/house-panel/listing). The release fills in the version.
 name: House Panel
-version: "1.0.19"
+version: "1.0.20"
 slug: house_panel
 description: Guest controls shown full screen on a Kindle
 url: https://github.com/mklmzrs/ha-addons
