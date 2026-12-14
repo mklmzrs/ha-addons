@@ -2,6 +2,7 @@
 
 Newest first.
 
+- Home fits on the Kindle screen again: the weather box is shorter and the buttons and gaps are a little tighter.
 - The Kindle's battery shows at the top of the panel and in Home Assistant as Kindle battery (sensor.kindle_battery), with whether it is charging. Needs the new house-panel.sh copied to the Kindle.
 - After the Kindle wakes up, the panel no longer shows "Can't reach the house". A lost connection keeps the screen as it was, with a small "Reconnecting…" note after a minute.
 - Home shows the weather: now, today and the next two days.
